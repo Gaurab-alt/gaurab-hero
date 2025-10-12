@@ -1,0 +1,70 @@
+.main-container{
+    display: flex;
+    flex-direction: column;
+    margin-top: 200px;
+    margin-left:100px; 
+    background-color: black;
+    padding-bottom:20px;
+   margin-right: 100px;
+     height:500px;
+    width: 400px; 
+    border-radius: 15px;
+  
+}
+.value-row{
+display:flex;
+background-color: gray;
+height: 100px;
+}
+.first-row{
+margin-top : 10px;
+margin-left: 15px;
+}
+.second-row{
+margin-top : 10px;
+margin-left: 15px;
+}
+.third-row{
+margin-top : 10px;
+margin-left: 15px;
+}
+.fourth-row{
+margin-top : 10px;
+margin-left: 15px;
+}
+.fifth-row{
+margin-top : 10px;
+margin-left: 15px;
+justify-content: start;
+}
+button{
+height:70px;
+width:70px;
+border:none;
+border-radius: 50%;
+background-color: rgb(88, 86, 86);
+margin-left: 15px;
+color: white;
+font-size: 30px;
+font-weight: bold;
+font-family: arial;
+
+}
+.add,
+.minus,
+.multiply,
+.divide,
+.clear{
+    background-color:#FFA500;
+}
+p{
+    
+    color:white;
+    font-size: 30px;
+font-weight: bold;
+font-family: arial;
+margin-left: 20px;
+}
+body{
+    justify-content: center;
+}
